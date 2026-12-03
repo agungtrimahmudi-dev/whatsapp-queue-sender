@@ -1,0 +1,13 @@
+# Secrets: never commit environment files or session material
+.env
+.env.*
+!.env.example
+auth_info/
+auth_info_baileys/
+sessions/
+
+# Local tooling
+node_modules/
+*.log
+Thumbs.db
+desktop.ini
